@@ -1,1 +1,1 @@
-# Apps-prog_Dispositivos_moveis
+# Apps da matéria de Programação para dispositivos móveis
